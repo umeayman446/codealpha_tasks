@@ -1,0 +1,55 @@
+Pay lacture
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Overlay for viewing full image -->
+    <div class="full-img" id="fullimgBox">
+        <img src="1 img.jpeg" alt="img" id="fullimg">
+        <span onclick="closefullimg()">x</span>
+    </div>
+
+    <!-- Gallery grid -->
+    <div class="image-gallery">
+        <img src="1 img.jpeg" alt="image 1" onclick="openfullimg(this.src)">
+        <img src="2 img.jpeg" alt="image 2" onclick="openfullimg(this.src)">
+        <img src="3 img.jpeg" alt="image 3" onclick="openfullimg(this.src)">
+        <img src="4img.jpeg" alt="image 4" onclick="openfullimg(this.src)">
+        <img src="5 img.jpeg" alt="image 5" onclick="openfullimg(this.src)">
+        <img src="6 img.jpeg" alt="image 6" onclick="openfullimg(this.src)">
+        <img src="7 img.jpeg" alt="image 7" onclick="openfullimg(this.src)">
+        <img src="8 img.jpeg" alt="image 8" onclick="openfullimg(this.src)">
+        <img src="9 img.jpeg" alt="image 9" onclick="openfullimg(this.src)">
+        <img src="10 img.jpeg" alt="image 10" onclick="openfullimg(this.src)">
+        <img src="11 img.jpeg" alt="image 11" onclick="openfullimg(this.src)">
+        <img src="12 img.jpeg" alt="image 12" onclick="openfullimg(this.src)">
+        <img src="13 img.jpeg" alt="image 13" onclick="openfullimg(this.src)">
+        <img src="14 img.jpeg" alt="image 14" onclick="openfullimg(this.src)">
+        <img src="15 img.jpeg" alt="image 15" onclick="openfullimg(this.src)">
+        <img src="16 img.jpeg" alt="image 16" onclick="openfullimg(this.src)">
+    </div>
+
+    <script>
+        var fullimgBox = document.getElementById("fullimgBox");
+        var fullimg = document.getElementById("fullimg");
+
+        function openfullimg(pic) {
+            fullimgBox.style.display = "flex";
+            fullimg.src = pic;
+        }
+
+        function closefullimg() {
+            fullimgBox.style.display = "none";
+        }
+    </script>
+</body>
+
+</html>
